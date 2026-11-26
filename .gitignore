@@ -1,0 +1,23 @@
+# 操作系统生成的文件和目录
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+.directory
+.Trash-*/
+
+# 编辑器的交换文件和备份文件
+*~
+*.swp
+*.swo
+
+# 仓库维护工具的虚拟环境和缓存
+/tools/.venv/
+/tools/.ruff_cache/
+/tools/.pytest_cache/
+
+# Python 字节码
+__pycache__/
+*.pyc

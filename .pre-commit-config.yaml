@@ -1,0 +1,25 @@
+minimum_pre_commit_version: "4.4.0"
+default_install_hook_types: [pre-commit]
+
+repos:
+  - repo: local
+    hooks:
+      - id: sync-skill-assets
+        name: Skill 公共脚本和指令同步
+        entry: uv run --project tools --locked python tools/sync_skill_assets.py --stage
+        language: unsupported
+        always_run: true
+        pass_filenames: false
+        require_serial: true
+      - id: format-markdown
+        name: Markdown 格式检查
+        entry: uv run --project tools --locked python tools/format_markdown.py --check
+        language: unsupported
+        files: '(?i)\.md$'
+        types: [file]
+      - id: format-python
+        name: Python 格式检查
+        entry: uv run --project tools --locked python tools/format_python.py --check
+        language: unsupported
+        files: '(?i)\.pyi?$'
+        types: [file]

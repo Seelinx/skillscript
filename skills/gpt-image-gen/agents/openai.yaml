@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT Image Gen"
+  short_description: "按描述生成或编辑图片，也能改写提示词或从参考图推导提示词。"
+  default_prompt: "使用 $gpt-image-gen 生成一张雨夜街景插画，画面中有暖色灯光和湿润路面的倒影。"

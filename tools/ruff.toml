@@ -1,0 +1,15 @@
+target-version = "py312"
+line-length = 120
+indent-width = 4
+# 文件范围由格式化脚本按 Git 状态决定。
+exclude = []
+respect-gitignore = false
+force-exclude = true
+
+[format]
+exclude = ["*.md", "*.ipynb"]
+indent-style = "space"
+line-ending = "lf"
+quote-style = "double"
+# 保留尾逗号触发的多行布局。
+skip-magic-trailing-comma = false

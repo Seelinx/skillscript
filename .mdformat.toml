@@ -1,0 +1,13 @@
+# 保留中文段落的作者换行，统一使用 LF，并检查渲染语义是否一致。
+wrap = "keep"
+end_of_line = "lf"
+number = true
+validate = true
+
+# 支持 GitHub 展示和 SKILL.md 元数据。代码块里的示例保留原有格式。
+extensions = ["gfm", "gfm_alerts", "footnote", "frontmatter"]
+codeformatters = []
+
+# 保留未引用的脚注，便于开发中先写注释再添加引用。
+[plugin.footnote]
+keep_orphans = true
